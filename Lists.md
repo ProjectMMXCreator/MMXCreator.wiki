@@ -1,5 +1,31 @@
 The lists of available assets for stages.
 # Weapons
 ## X1 Weapons
-- Shotgu nIce
+- Shotgun Ice
 - Storm Tornado
+- Fire Wave
+- Rolling Shield
+- Homing Torpedo
+- Chameleon Sting
+- Electric Spark
+- Boomerang Cutter
+## X2 Weapons
+- Bubble Splash
+- Strike Chain
+- Speed Burner 
+- Magnet Mine
+- Silk Shot
+- Crystal Hunter
+- Spin Wheel
+- Sonic Slicer
+## X3 Weapons
+- Frost Shield
+- Triad Thunder
+- Tornado Fang
+- Ray Splasher
+- Gravity Well
+- Parasitic Bomb
+- Spinning Blade
+- Acid Burst
+## Custom Weapons
+- None yet.

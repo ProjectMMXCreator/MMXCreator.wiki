@@ -1,5 +1,5 @@
 The lists of available assets for stages.
 # Weapons
 ## X1 Weapons
-- Shot. Ice
+- Shotgu nIce
 - Storm Tornado

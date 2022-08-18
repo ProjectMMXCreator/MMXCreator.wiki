@@ -1,0 +1,1 @@
+Sting Engine - Copyright 2022, Sting Engine Team. Mega Man X is owned by Capcom.

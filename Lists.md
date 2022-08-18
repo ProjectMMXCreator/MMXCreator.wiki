@@ -1,4 +1,4 @@
-The lists of available assets for stages.
+The lists of available assets for games.
 # Weapons
 ## X1 Weapons
 - Shotgun Ice
